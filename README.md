@@ -21,6 +21,7 @@ environment variable. Vercel's root directory is `main-site`.
 README.md
 .gitignore
 main-site/     the site Vercel deploys, see main-site/README.md
+docs/          liquid-glass-spec.md, how the liquid glass works and is fitted
 scripts/       data vendoring and pre-deploy checks, see scripts/README.md
 ```
 

@@ -31,4 +31,13 @@ self-hosted tile source.
 CARTO's basemaps were tried first and now need an API key, which this
 project does not use.
 
+## Liquid glass
+
+The header, search bar, dropdowns, zoom buttons, station panel and dialogs are
+liquid glass, to `docs/liquid-glass-spec.md` at the repo root: they bend the map
+behind them in Chromium, and are frosted with lit edges elsewhere.
+`js/glass-page.js` and `css/liquid-glass.css` are copied from the spec
+unchanged; `js/glass.js` says what is glass here. Graphics Low in the theme
+window brings back the plain frosted glass.
+
 Bump `VERSION` in `sw.js` on every change to anything in this directory.

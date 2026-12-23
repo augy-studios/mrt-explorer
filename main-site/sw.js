@@ -28,7 +28,7 @@
 //    fails the whole install on one bad path, and without 'reload' a bumped
 //    worker can fill its new cache from the HTTP cache's old files.
 
-const VERSION = "mrtexplorer-v6";
+const VERSION = "mrtexplorer-v7";
 
 const SHELL = `mrtexplorer-shell-${VERSION}`;
 
@@ -65,6 +65,7 @@ const FONT_CSS = "https://fonts.googleapis.com/css2?family=Jua&display=swap";
 const PRECACHE = [
   "/",
 
+  "/css/liquid-glass.css",
   "/css/theme.css",
   "/css/style.css",
 
@@ -76,6 +77,8 @@ const PRECACHE = [
   "/js/lines.js",
   "/js/stations.js",
   "/js/map.js",
+  "/js/glass.js",
+  "/js/glass-page.js",
 
   "/vendor/leaflet/leaflet.js",
   "/vendor/leaflet/leaflet.css",
