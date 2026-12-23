@@ -28,7 +28,7 @@
 //    fails the whole install on one bad path, and without 'reload' a bumped
 //    worker can fill its new cache from the HTTP cache's old files.
 
-const VERSION = "mrtexplorer-v7";
+const VERSION = "mrtexplorer-v8";
 
 const SHELL = `mrtexplorer-shell-${VERSION}`;
 
@@ -78,6 +78,7 @@ const PRECACHE = [
   "/js/stations.js",
   "/js/map.js",
   "/js/glass.js",
+  "/js/glass-blobs.js",
   "/js/glass-page.js",
 
   "/vendor/leaflet/leaflet.js",
